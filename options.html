@@ -1,11 +1,28 @@
 <!doctype html>
 <html>
-    <head>
-        <meta charset="UTF-8" />
-        <title>Hotkey Settings</title>
-    </head>
-    <body>
-        <h1>Settings</h1>
-        <p>Тут буде форма для додавання сторінок</p>
-    </body>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hotkey Settings</title>
+  </head>
+  <body>
+    <h1>Settings</h1>
+
+    <form id="pageForm">
+      <label>
+        Name:
+        <input type="text" id="pageName" required />
+      </label>
+      <br /><br />
+      <label>
+        URL:
+        <input type="url" id="pageUrl" required />
+      </label>
+      <br /><br />
+      <button type="submit">Add page</button>
+    </form>
+
+    <ul id="pagesList"></ul>
+
+    <script src="options.js"></script>
+  </body>
 </html>
